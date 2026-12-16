@@ -1,0 +1,39 @@
+PROBLEM 9: BREADTH FIRST SEARCH (BFS) TRAVERSAL
+
+1. Problem Statement:
+Write a C program to perform Breadth First Search (BFS) traversal of a graph.
+
+2. Algorithm:
+1. Start.
+2. Create a graph using an adjacency matrix.
+3. Mark all vertices as unvisited.
+4. Insert the starting vertex into the queue.
+5. Mark the starting vertex as visited.
+6. Remove a vertex from the queue and display it.
+7. Visit all its unvisited adjacent vertices.
+8. Insert them into the queue and mark them as visited.
+9. Repeat until the queue is empty.
+10. Stop.
+
+3. Sample Input:
+Graph vertices: 0, 1, 2, 3, 4
+Starting vertex: 0
+
+4. Sample Output:
+BFS Traversal: 0 1 2 3 4
+
+5. Test Cases:
+
+Test Case 1:
+Starting vertex: 0
+Output: 0 1 2 3 4
+
+Test Case 2:
+Starting vertex: 1
+Output: 1 0 3 4 2
+
+6. Time Complexity:
+O(V²), where V is the number of vertices.
+
+7. Space Complexity:
+O(V²), for the adjacency matrix.
