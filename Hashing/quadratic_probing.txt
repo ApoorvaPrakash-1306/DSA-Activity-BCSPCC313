@@ -1,0 +1,49 @@
+PROBLEM 12: QUADRATIC PROBING IN HASHING
+
+1. Problem Statement:
+Write a C program to implement hashing using quadratic probing to resolve collisions.
+
+2. Algorithm:
+1. Start.
+2. Create a hash table of size 10.
+3. Initialize all positions to -1.
+4. Read the elements to be inserted.
+5. Calculate the hash index using key % SIZE.
+6. If the position is occupied, calculate a new index using (index + i * i) % SIZE.
+7. Repeat until an empty position is found.
+8. Insert the element.
+9. Display the hash table.
+10. Stop.
+
+3. Sample Input:
+Elements: 25, 35, 45, 15
+
+4. Sample Output:
+Hash Table:
+0 : -1
+1 : -1
+2 : -1
+3 : 45
+4 : -1
+5 : 25
+6 : 35
+7 : -1
+8 : 15
+9 : -1
+
+5. Test Cases:
+
+Test Case 1:
+Input: 25, 35, 45
+Output: 25 at index 5, 35 at index 6, 45 at index 9
+
+Test Case 2:
+Input: 12, 22, 32
+Output: 12 at index 2, 22 at index 3, 32 at index 6
+
+6. Time Complexity:
+Average case: O(1)
+Worst case: O(n)
+
+7. Space Complexity:
+O(SIZE), for the hash table.
