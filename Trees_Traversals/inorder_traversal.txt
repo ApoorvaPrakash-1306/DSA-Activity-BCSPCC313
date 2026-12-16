@@ -1,0 +1,37 @@
+PROBLEM 3: INORDER TRAVERSAL OF BINARY TREE
+
+1. Problem Statement:
+Write a C program to perform inorder traversal of a binary tree.
+
+2. Algorithm:
+1. Start.
+2. Create a binary tree.
+3. Check whether the root is NULL.
+4. If root is not NULL:
+   a. Traverse the left subtree.
+   b. Visit the root node.
+   c. Traverse the right subtree.
+5. Display the elements.
+6. Stop.
+
+3. Sample Input:
+Binary tree nodes: 10, 20, 30, 40, 50
+
+4. Sample Output:
+Inorder Traversal: 40 20 50 10 30
+
+5. Test Cases:
+
+Test Case 1:
+Input tree: 10, 20, 30, 40, 50
+Expected output: 40 20 50 10 30
+
+Test Case 2:
+Input tree: 10, 20, 30, 40, 50
+Expected output: 40 20 50 10 30
+
+6. Time Complexity:
+O(n), where n is the number of nodes.
+
+7. Space Complexity:
+O(h), where h is the height of the tree.
