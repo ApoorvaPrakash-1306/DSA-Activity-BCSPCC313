@@ -1,0 +1,53 @@
+
+PROBLEM 2: CIRCULAR QUEUE USING ARRAYS
+
+1. Problem Statement:
+Write a C program to implement a circular queue using an array with insertion, deletion and display operations.
+
+2. Algorithm:
+
+1. Start.
+2. Initialize front and rear to -1.
+3. Display the menu.
+4. If insertion is selected:
+   a. Check whether the queue is full.
+   b. If not full, insert the element.
+5. If deletion is selected:
+   a. Check whether the queue is empty.
+   b. If not empty, delete the front element.
+6. If display is selected, display all queue elements.
+7. Repeat until Exit is selected.
+8. Stop.
+
+3. Sample Input:
+1
+10
+1
+20
+3
+4
+
+4. Sample Output:
+Queue: 10 20
+
+5. Test Cases:
+
+Test Case 1:
+Insert: 10, 20
+Output: Queue: 10 20
+
+Test Case 2:
+Delete an element from queue.
+Output: Deleted: 10
+
+Test Case 3:
+Delete from an empty queue.
+Output: Queue is Empty
+
+6. Time Complexity:
+Insertion: O(1)
+Deletion: O(1)
+Display: O(n)
+
+7. Space Complexity:
+O(n)
