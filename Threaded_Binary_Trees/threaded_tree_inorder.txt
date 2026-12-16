@@ -1,0 +1,36 @@
+PROBLEM 6: INORDER TRAVERSAL OF A THREADED BINARY TREE
+
+1. Problem Statement:
+Write a C program to perform inorder traversal of a threaded binary tree.
+
+2. Algorithm:
+1. Start.
+2. Create a threaded binary tree.
+3. Find the leftmost node.
+4. Display the current node.
+5. If the right pointer is a thread, move to the inorder successor.
+6. Otherwise, move to the leftmost node of the right subtree.
+7. Repeat until all nodes are visited.
+8. Stop.
+
+3. Sample Input:
+20, 10, 30, 5, 15
+
+4. Sample Output:
+Inorder Traversal: 5 10 15 20 30
+
+5. Test Cases:
+
+Test Case 1:
+Input: 20, 10, 30
+Output: 10 20 30
+
+Test Case 2:
+Input: 20, 10, 30, 5, 15
+Output: 5 10 15 20 30
+
+6. Time Complexity:
+O(n), where n is the number of nodes.
+
+7. Space Complexity:
+O(1), as traversal does not use recursion or an extra stack.
