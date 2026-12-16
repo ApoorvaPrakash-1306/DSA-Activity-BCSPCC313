@@ -1,0 +1,38 @@
+PROBLEM 10: DEPTH FIRST SEARCH (DFS) TRAVERSAL
+
+1. Problem Statement:
+Write a C program to perform Depth First Search (DFS) traversal of a graph.
+
+2. Algorithm:
+1. Start.
+2. Create a graph using an adjacency matrix.
+3. Mark all vertices as unvisited.
+4. Start DFS from the given vertex.
+5. Mark the current vertex as visited.
+6. Display the current vertex.
+7. Visit an unvisited adjacent vertex using recursion.
+8. Repeat until all reachable vertices are visited.
+9. Stop.
+
+3. Sample Input:
+Graph vertices: 0, 1, 2, 3, 4
+Starting vertex: 0
+
+4. Sample Output:
+DFS Traversal: 0 1 3 4 2
+
+5. Test Cases:
+
+Test Case 1:
+Starting vertex: 0
+Output: 0 1 3 4 2
+
+Test Case 2:
+Starting vertex: 1
+Output: 1 0 2 4 3
+
+6. Time Complexity:
+O(V²), where V is the number of vertices.
+
+7. Space Complexity:
+O(V²), for the adjacency matrix.
