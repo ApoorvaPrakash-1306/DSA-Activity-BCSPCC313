@@ -1,0 +1,37 @@
+PROBLEM 13: INSERTION IN A LEFTIST TREE
+
+1. Problem Statement:
+Write a C program to insert elements into a Leftist Tree using the merge operation.
+
+2. Algorithm:
+1. Start.
+2. Create an empty Leftist Tree.
+3. Read the value to be inserted.
+4. Create a new node.
+5. Merge the new node with the existing tree.
+6. Maintain the leftist property by swapping the left and right subtrees when required.
+7. Repeat for all elements.
+8. Display the tree.
+9. Stop.
+
+3. Sample Input:
+Elements: 30, 10, 20, 5
+
+4. Sample Output:
+Leftist Tree: 5 10 30 20
+
+5. Test Cases:
+
+Test Case 1:
+Input: 30, 10
+Output: 10 30
+
+Test Case 2:
+Input: 30, 10, 20, 5
+Output: 5 10 30 20
+
+6. Time Complexity:
+O(log n) for insertion using merge.
+
+7. Space Complexity:
+O(log n) auxiliary recursion space for merge.
