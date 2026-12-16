@@ -18,7 +18,7 @@ Write a C program to insert elements into a Leftist Tree using the merge operati
 Elements: 30, 10, 20, 5
 
 4. Sample Output:
-Leftist Tree: 5 10 30 20
+Leftist Tree: 5 10 20 30
 
 5. Test Cases:
 
