@@ -1,0 +1,37 @@
+PROBLEM 5: INSERTION IN A THREADED BINARY TREE
+
+1. Problem Statement:
+Write a C program to insert elements into an inorder threaded binary tree and display its inorder traversal.
+
+2. Algorithm:
+1. Start.
+2. Create an empty threaded binary tree.
+3. Read the value to be inserted.
+4. Search for the correct position.
+5. Create a new node.
+6. Update the left and right threads.
+7. Repeat insertion for all elements.
+8. Display the inorder traversal.
+9. Stop.
+
+3. Sample Input:
+20, 10, 30, 5, 15
+
+4. Sample Output:
+Inorder Traversal: 5 10 15 20 30
+
+5. Test Cases:
+
+Test Case 1:
+Input: 20, 10, 30
+Output: 10 20 30
+
+Test Case 2:
+Input: 20, 10, 30, 5, 15
+Output: 5 10 15 20 30
+
+6. Time Complexity:
+O(n) for each insertion in the worst case.
+
+7. Space Complexity:
+O(n), where n is the number of nodes.
