@@ -1,0 +1,45 @@
+
+PROBLEM 1: INFIX TO POSTFIX CONVERSION
+
+1. Problem Statement:
+Write a C program to convert an infix expression into a postfix expression using a stack.
+
+2. Algorithm:
+1. Start.
+2. Read the infix expression.
+3. Scan the expression from left to right.
+4. If the character is an operand, add it to postfix.
+5. If it is an opening bracket, push it onto the stack.
+6. If it is a closing bracket, pop until the opening bracket is found.
+7. If it is an operator, compare its priority with the stack operator.
+8. Pop operators of higher or equal priority.
+9. Push the current operator.
+10. Pop all remaining operators.
+11. Display the postfix expression.
+12. Stop.
+
+3. Sample Input:
+A+B*C
+
+4. Sample Output:
+Postfix expression: ABC*+
+
+5. Test Cases:
+
+Test Case 1:
+Input: A+B
+Output: AB+
+
+Test Case 2:
+Input: A+B*C
+Output: ABC*+
+
+Test Case 3:
+Input: (A+B)*C
+Output: AB+C*
+
+6. Time Complexity:
+O(n)
+
+7. Space Complexity:
+O(n)
