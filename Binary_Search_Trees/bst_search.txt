@@ -1,0 +1,39 @@
+PROBLEM 7: SEARCHING AN ELEMENT IN A BINARY SEARCH TREE
+
+1. Problem Statement:
+Write a C program to search for an element in a Binary Search Tree (BST).
+
+2. Algorithm:
+1. Start.
+2. Create a Binary Search Tree.
+3. Read the element to be searched.
+4. Compare the element with the root node.
+5. If both are equal, display "Element found".
+6. If the element is smaller, search the left subtree.
+7. If the element is greater, search the right subtree.
+8. If the element is not present, display "Element not found".
+9. Stop.
+
+3. Sample Input:
+BST elements: 50, 30, 70, 20, 40
+Search element: 40
+
+4. Sample Output:
+Element found
+
+5. Test Cases:
+
+Test Case 1:
+Search element: 40
+Output: Element found
+
+Test Case 2:
+Search element: 60
+Output: Element not found
+
+6. Time Complexity:
+O(log n) for a balanced BST.
+O(n) in the worst case.
+
+7. Space Complexity:
+O(h), where h is the height of the tree.
